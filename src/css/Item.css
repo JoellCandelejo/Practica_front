@@ -1,0 +1,36 @@
+.item{
+  background-color: #FAFAFA;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 24px;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.text{
+  margin: 0;
+  width: calc(100% - 120px);
+  font-size: 18px;
+}
+
+.completed{
+  text-decoration: line-through;
+  color: gray;
+}
+
+.check{
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  color: green;
+}
+
+.delete{
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  color: red;
+}
